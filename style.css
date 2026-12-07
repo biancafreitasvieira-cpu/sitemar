@@ -1,0 +1,186 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f0faff;
+    color: #082c4c;
+}
+
+header {
+    background: #062744;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    color: #38c9ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38c9ff;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(0, 35, 65, 0.45),
+        rgba(0, 35, 65, 0.65)
+    ), url("https://images.unsplash.com/photo-1530053969600-caed2596d242?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 150px 20px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    background: #12b9ee;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background: #0789bb;
+}
+
+.animais {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.animais h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.animais > p {
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+    color: #0789bb;
+}
+
+.card p {
+    padding: 0 15px 20px;
+}
+
+.curiosidades {
+    background: #062744;
+    color: white;
+    padding: 50px 8%;
+}
+
+.curiosidades h2,
+.conservacao h2 {
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.curiosidades p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.conservacao {
+    background: #d9f7ff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.conservacao p {
+    font-size: 18px;
+}
+
+footer {
+    background: #031b30;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
